@@ -1,8 +1,48 @@
 # UAPI Agent Skills
 
+[![skills.sh](https://skills.sh/b/AxT-Team/uapi-agent-skills)](https://skills.sh/AxT-Team/uapi-agent-skills)
+[![GitHub](https://img.shields.io/github/stars/AxT-Team/uapi-agent-skills?style=social)](https://github.com/AxT-Team/uapi-agent-skills)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+> Official Agent Skills for the [uapis.cn](https://uapis.cn) public API
+> platform. **86 single-endpoint skills**, each one wrapping a single
+> UAPI HTTP operation so an AI agent can pick exactly the tool it needs.
+
+## English summary
+
+This repository ships **86 [Agent Skills](https://agentskills.io)** that map
+1-to-1 to endpoints of the [UAPI](https://uapis.cn) public API platform
+(network lookups, text utilities, image processing, social-platform queries,
+translation, search, weather, time, OCR, and more).
+
+Install with the [`skills`](https://skills.sh) CLI by vercel-labs:
+
+```bash
+# Browse without installing
+npx skills add AxT-Team/uapi-agent-skills --list
+
+# Install a single endpoint
+npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-misc-weather
+
+# Install everything globally
+npx skills add AxT-Team/uapi-agent-skills --all -g
+```
+
+After installing, your AI agent (Claude Code, Codex, Cursor, OpenCode, Gemini,
+…) will have a pre-validated tool definition for that UAPI endpoint —
+including parameters, default values, response schema, and rate-limit
+guidance.
+
+See [`AGENTS.md`](./AGENTS.md) for the full agent-facing playbook, or browse
+the [uapis.cn docs](https://uapis.cn/docs/api-reference/introduction) for the
+underlying REST reference.
+
+## 中文说明
+
 这个仓库包含 86 个单接口 skill，每个 skill 只对应一个 UAPI 接口。
 
 如果你只想让 AI 使用某一个具体接口，可以直接在下面按分类展开，找到对应的 skill 后复制安装命令。
+
 
 ### 常用工具
 
