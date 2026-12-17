@@ -5,12 +5,12 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 > Official Agent Skills for the [uapis.cn](https://uapis.cn) public API
-> platform. **86 single-endpoint skills**, each one wrapping a single
+> platform. **115 single-endpoint skills**, each one wrapping a single
 > UAPI HTTP operation so an AI agent can pick exactly the tool it needs.
 
 ## English summary
 
-This repository ships **86 [Agent Skills](https://agentskills.io)** that map
+This repository ships **115 [Agent Skills](https://agentskills.io)** that map
 1-to-1 to endpoints of the [UAPI](https://uapis.cn) public API platform
 (network lookups, text utilities, image processing, social-platform queries,
 translation, search, weather, time, OCR, and more).
@@ -39,7 +39,7 @@ underlying REST reference.
 
 ## 中文说明
 
-这个仓库包含 86 个单接口 skill，每个 skill 只对应一个 UAPI 接口。
+这个仓库包含 115 个单接口 skill，每个 skill 只对应一个 UAPI 接口。
 
 如果你只想让 AI 使用某一个具体接口，可以直接在下面按分类展开，找到对应的 skill 后复制安装命令。
 
@@ -73,6 +73,15 @@ underlying REST reference.
 - Skill：`uapi-get-misc-lunartime`
 - 接口：`GET /misc/lunartime`
 - 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-misc-lunartime`
+
+</details>
+
+<details>
+<summary>查询历史天气</summary>
+
+- Skill：`uapi-get-misc-weather-history`
+- 接口：`GET /misc/weather/history`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-misc-weather-history`
 
 </details>
 
@@ -113,11 +122,29 @@ underlying REST reference.
 </details>
 
 <details>
+<summary>查询电影票房</summary>
+
+- Skill：`uapi-get-misc-movie-box-office`
+- 接口：`GET /misc/movie-box-office`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-misc-movie-box-office`
+
+</details>
+
+<details>
 <summary>查询节假日与万年历</summary>
 
 - Skill：`uapi-get-misc-holiday-calendar`
 - 接口：`GET /misc/holiday-calendar`
 - 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-misc-holiday-calendar`
+
+</details>
+
+<details>
+<summary>电影收视排行查询</summary>
+
+- Skill：`uapi-get-misc-movie-rating-rank`
+- 接口：`GET /misc/movie-rating-rank`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-misc-movie-rating-rank`
 
 </details>
 
@@ -202,6 +229,15 @@ underlying REST reference.
 </details>
 
 <details>
+<summary>图片抠图（背景移除）</summary>
+
+- Skill：`uapi-post-image-matting`
+- 接口：`POST /image/matting`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-image-matting`
+
+</details>
+
+<details>
 <summary>图片敏感检测</summary>
 
 - Skill：`uapi-post-image-nsfw`
@@ -234,6 +270,15 @@ underlying REST reference.
 - Skill：`uapi-post-image-compress`
 - 接口：`POST /image/compress`
 - 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-image-compress`
+
+</details>
+
+<details>
+<summary>查询必应壁纸历史</summary>
+
+- Skill：`uapi-get-image-bing-daily-history`
+- 接口：`GET /image/bing-daily/history`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-image-bing-daily-history`
 
 </details>
 
@@ -279,6 +324,24 @@ underlying REST reference.
 - Skill：`uapi-get-avatar-gravatar`
 - 接口：`GET /avatar/gravatar`
 - 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-avatar-gravatar`
+
+</details>
+
+<details>
+<summary>解码并缩放图片</summary>
+
+- Skill：`uapi-post-image-decode`
+- 接口：`POST /image/decode`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-image-decode`
+
+</details>
+
+<details>
+<summary>通用 OCR 文字识别</summary>
+
+- Skill：`uapi-post-image-ocr`
+- 接口：`POST /image/ocr`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-image-ocr`
 
 </details>
 
@@ -377,6 +440,24 @@ underlying REST reference.
 - Skill：`uapi-post-text-md5-verify`
 - 接口：`POST /text/md5/verify`
 - 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-text-md5-verify`
+
+</details>
+
+<details>
+<summary>Markdown 转 HTML</summary>
+
+- Skill：`uapi-post-text-markdown-to-html`
+- 接口：`POST /text/markdown-to-html`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-text-markdown-to-html`
+
+</details>
+
+<details>
+<summary>Markdown 转 PDF</summary>
+
+- Skill：`uapi-post-text-markdown-to-pdf`
+- 接口：`POST /text/markdown-to-pdf`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-text-markdown-to-pdf`
 
 </details>
 
@@ -499,6 +580,95 @@ underlying REST reference.
 
 </details>
 
+### 游戏相关
+
+<details>
+<summary>展开查看 游戏相关</summary>
+
+<details>
+<summary>Epic 免费游戏</summary>
+
+- Skill：`uapi-get-game-epic-free`
+- 接口：`GET /game/epic-free`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-epic-free`
+
+</details>
+
+<details>
+<summary>Minecraft 最新版本</summary>
+
+- Skill：`uapi-get-game-minecraft-version`
+- 接口：`GET /game/minecraft/version`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-minecraft-version`
+
+</details>
+
+<details>
+<summary>搜索 MC Mod/插件</summary>
+
+- Skill：`uapi-get-game-minecraft-mods`
+- 接口：`GET /game/minecraft/mods`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-minecraft-mods`
+
+</details>
+
+<details>
+<summary>查询 MC 基岩版服务器</summary>
+
+- Skill：`uapi-get-game-minecraft-bedrockstatus`
+- 接口：`GET /game/minecraft/bedrockstatus`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-minecraft-bedrockstatus`
+
+</details>
+
+<details>
+<summary>查询 MC 曾用名</summary>
+
+- Skill：`uapi-get-game-minecraft-historyid`
+- 接口：`GET /game/minecraft/historyid`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-minecraft-historyid`
+
+</details>
+
+<details>
+<summary>查询 MC 服务器</summary>
+
+- Skill：`uapi-get-game-minecraft-serverstatus`
+- 接口：`GET /game/minecraft/serverstatus`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-minecraft-serverstatus`
+
+</details>
+
+<details>
+<summary>查询 MC 玩家</summary>
+
+- Skill：`uapi-get-game-minecraft-userinfo`
+- 接口：`GET /game/minecraft/userinfo`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-minecraft-userinfo`
+
+</details>
+
+<details>
+<summary>查询 Steam 游戏服务器</summary>
+
+- Skill：`uapi-get-game-steam-servers`
+- 接口：`GET /game/steam/servers`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-steam-servers`
+
+</details>
+
+<details>
+<summary>查询 Steam 用户</summary>
+
+- Skill：`uapi-get-game-steam-summary`
+- 接口：`GET /game/steam/summary`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-steam-summary`
+
+</details>
+
+
+</details>
+
 ### 社交平台
 
 <details>
@@ -559,6 +729,15 @@ underlying REST reference.
 </details>
 
 <details>
+<summary>查询 GitHub 用户信息</summary>
+
+- Skill：`uapi-get-github-user`
+- 接口：`GET /github/user`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-github-user`
+
+</details>
+
+<details>
 <summary>查询 QQ 信息</summary>
 
 - Skill：`uapi-get-social-qq-userinfo`
@@ -579,53 +758,44 @@ underlying REST reference.
 
 </details>
 
-### 游戏相关
+### 美食菜谱
 
 <details>
-<summary>展开查看 游戏相关</summary>
+<summary>展开查看 美食菜谱</summary>
 
 <details>
-<summary>Epic 免费游戏</summary>
+<summary>菜谱搜索</summary>
 
-- Skill：`uapi-get-game-epic-free`
-- 接口：`GET /game/epic-free`
-- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-epic-free`
+- Skill：`uapi-get-food-recipe`
+- 接口：`GET /food/recipe`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-food-recipe`
 
 </details>
 
 <details>
-<summary>查询 MC 曾用名</summary>
+<summary>菜谱详情</summary>
 
-- Skill：`uapi-get-game-minecraft-historyid`
-- 接口：`GET /game/minecraft/historyid`
-- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-minecraft-historyid`
-
-</details>
-
-<details>
-<summary>查询 MC 服务器</summary>
-
-- Skill：`uapi-get-game-minecraft-serverstatus`
-- 接口：`GET /game/minecraft/serverstatus`
-- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-minecraft-serverstatus`
+- Skill：`uapi-get-food-recipe-detail`
+- 接口：`GET /food/recipe/detail`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-food-recipe-detail`
 
 </details>
 
 <details>
-<summary>查询 MC 玩家</summary>
+<summary>食材搜索</summary>
 
-- Skill：`uapi-get-game-minecraft-userinfo`
-- 接口：`GET /game/minecraft/userinfo`
-- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-minecraft-userinfo`
+- Skill：`uapi-get-food-ingredient`
+- 接口：`GET /food/ingredient`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-food-ingredient`
 
 </details>
 
 <details>
-<summary>查询 Steam 用户</summary>
+<summary>食材营养详情</summary>
 
-- Skill：`uapi-get-game-steam-summary`
-- 接口：`GET /game/steam/summary`
-- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-game-steam-summary`
+- Skill：`uapi-get-food-ingredient-detail`
+- 接口：`GET /food/ingredient/detail`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-food-ingredient-detail`
 
 </details>
 
@@ -764,6 +934,50 @@ underlying REST reference.
 
 </details>
 
+### 水印与 AIGC 标识
+
+<details>
+<summary>展开查看 水印与 AIGC 标识</summary>
+
+<details>
+<summary>提取图片隐水印</summary>
+
+- Skill：`uapi-post-watermark-decode`
+- 接口：`POST /watermark/decode`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-watermark-decode`
+
+</details>
+
+<details>
+<summary>添加 AI 生成内容标识</summary>
+
+- Skill：`uapi-post-watermark-label`
+- 接口：`POST /watermark/label`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-watermark-label`
+
+</details>
+
+<details>
+<summary>添加图片隐水印</summary>
+
+- Skill：`uapi-post-watermark-embed`
+- 接口：`POST /watermark/embed`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-watermark-embed`
+
+</details>
+
+<details>
+<summary>生成 AIGC 服务提供者编码</summary>
+
+- Skill：`uapi-post-watermark-producer-code`
+- 接口：`POST /watermark/producer-code`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-watermark-producer-code`
+
+</details>
+
+
+</details>
+
 ### Clipzy 在线剪贴板
 
 <details>
@@ -793,6 +1007,41 @@ underlying REST reference.
 - Skill：`uapi-get-clipzy-raw`
 - 接口：`GET /api/raw/{id}`
 - 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-clipzy-raw`
+
+</details>
+
+
+</details>
+
+### 词典查询
+
+<details>
+<summary>展开查看 词典查询</summary>
+
+<details>
+<summary>单词发音</summary>
+
+- Skill：`uapi-get-dictionary-audio`
+- 接口：`GET /dictionary/audio`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-dictionary-audio`
+
+</details>
+
+<details>
+<summary>单词查询</summary>
+
+- Skill：`uapi-get-dictionary-lookup`
+- 接口：`GET /dictionary/lookup`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-dictionary-lookup`
+
+</details>
+
+<details>
+<summary>词典推荐语</summary>
+
+- Skill：`uapi-get-dictionary-suggest`
+- 接口：`GET /dictionary/suggest`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-dictionary-suggest`
 
 </details>
 
@@ -860,6 +1109,58 @@ underlying REST reference.
 
 </details>
 
+### 每日内容
+
+<details>
+<summary>展开查看 每日内容</summary>
+
+<details>
+<summary>每日单词</summary>
+
+- Skill：`uapi-get-daily-word`
+- 接口：`GET /daily/word`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-daily-word`
+
+</details>
+
+<details>
+<summary>每日新闻图</summary>
+
+- Skill：`uapi-get-daily-news-image`
+- 接口：`GET /daily/news-image`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-daily-news-image`
+
+</details>
+
+
+</details>
+
+### 语录内容
+
+<details>
+<summary>展开查看 语录内容</summary>
+
+<details>
+<summary>一言</summary>
+
+- Skill：`uapi-get-saying`
+- 接口：`GET /saying`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-saying`
+
+</details>
+
+<details>
+<summary>一言（随机/每日/场景/此刻）</summary>
+
+- Skill：`uapi-get-saying-random`
+- 接口：`GET /saying/random`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-saying-random`
+
+</details>
+
+
+</details>
+
 ### 状态查询
 
 <details>
@@ -912,34 +1213,34 @@ underlying REST reference.
 
 </details>
 
-### 每日内容
+### AI 与模型
 
 <details>
-<summary>展开查看 每日内容</summary>
+<summary>展开查看 AI 与模型</summary>
 
 <details>
-<summary>每日新闻图</summary>
+<summary>查询 AI 模型列表</summary>
 
-- Skill：`uapi-get-daily-news-image`
-- 接口：`GET /daily/news-image`
-- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-daily-news-image`
+- Skill：`uapi-get-ai-models`
+- 接口：`GET /ai/models`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-ai-models`
 
 </details>
 
 
 </details>
 
-### 语录内容
+### 代码执行
 
 <details>
-<summary>展开查看 语录内容</summary>
+<summary>展开查看 代码执行</summary>
 
 <details>
-<summary>一言</summary>
+<summary>在线运行代码</summary>
 
-- Skill：`uapi-get-saying`
-- 接口：`GET /saying`
-- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-get-saying`
+- Skill：`uapi-post-execution-run`
+- 接口：`POST /execution/run`
+- 安装命令：`npx skills add AxT-Team/uapi-agent-skills --skill uapi-post-execution-run`
 
 </details>
 

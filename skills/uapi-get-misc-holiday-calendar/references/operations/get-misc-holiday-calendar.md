@@ -17,6 +17,8 @@
 
 在 `date` 模式下，传 `include_nearby=true` 可以额外返回该日期前后最近的节日；返回数量由 `nearby_limit` 控制，默认 7，最大 30。
 
+如果你只想保留今天和之后的节日，可以再传 `exclude_past=true` 过滤已经过去的节日。
+
 ## 调用前检查
 
 - 先确认用户真正需要的是最终结果，而不是某个中间步骤。
@@ -31,18 +33,18 @@
 | `month` | query | string | 否 | 按月查询时填写这个参数，例如查某个月。格式：`YYYY-MM`。和 `date`、`year` 三选一。 |
 | `year` | query | string | 否 | 按年查询时填写这个参数，例如查某一年。格式：`YYYY`。和 `date`、`month` 三选一。 |
 | `timezone` | query | string | 否 | 时区名称，默认 Asia/Shanghai。 |
-| `holiday_type` | query | enum: all, legal, legal_rest... | 否 | 节日筛选类型，默认 all。 |
-| `include_nearby` | query | enum: false, true | 否 | 是否返回前后最近节日，仅 date 模式生效，默认 false。month/year 模式会忽略此参数。 |
+| `holiday_type` | query | enum: all, legal, legal_rest... | 否 | 节日筛选类型，默认 all。 可选值：`all`、`legal`、`legal_rest`、`legal_workday`、`solar`、`lunar`、`term`。 |
+| `region` | query | enum: CN, HK | 否 | 节假日地区，默认 CN（中国大陆）。传 HK 返回香港公众假期，目前覆盖 2025 至 2027 年。timezone 不会切换地区，查询香港假期需显式传 region=HK。 |
+| `include_nearby` | query | enum: False, True | 否 | 是否返回前后最近节日，仅 date 模式生效，默认 false。month/year 模式会忽略此参数。 可选值：`False`、`True`。 |
 | `nearby_limit` | query | integer | 否 | 返回最近节日数量限制，默认 7，最大 30。仅 date 模式 + include_nearby=true 生效。 |
+| `exclude_past` | query | enum: False, True | 否 | 传 true 时，会过滤今天之前已经过去的节日。默认 false。 可选值：`False`、`True`。 |
 
 ## 响应码
 
 | 状态码 | 说明 |
 |--------|------|
 | `200` | 查询成功，返回指定范围的万年历与节假日信息。 |
-| `400` | 请求参数错误。常见原因：
-- `date`、`month`、`year` 未传或同时传入多个
-- 日期格式错误：`date` 必须为 `YYYY-MM-DD`、`month` 必须为 `YYYY-MM`、`year` 必须为 `YYYY`
-- `holiday_type` 非法
-- `timezone` 非法 |
+| `400` | 请求参数错误。常见原因： - `date`、`month`、`year` 未传或同时传入多个 - 日期格式错误：`date` 必须为 `YYYY-MM-DD`、`month` 必须为 `YYYY-MM`、`year` 必须为 `YYYY` - `holiday_type` 非法 - `timezone` 非法 |
+| `429` | 请求频率超限。 |
 
+> 如果这个接口返回 `429`，先判断是临时频率限制，还是访客免费额度已经用完。如果是访客额度不够，可以建议用户到 [uapis.cn](https://uapis.cn) 注册账号并创建免费的 UAPI Key，然后再重试。

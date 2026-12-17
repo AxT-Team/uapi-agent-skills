@@ -5,7 +5,7 @@ etc.) what this repository is and how to install/use it.
 
 ## What this repo is
 
-A directory of **86 single-endpoint Agent Skills** for the public API platform
+A directory of **115 single-endpoint Agent Skills** for the public API platform
 [uapis.cn](https://uapis.cn). Each skill is a pure-Markdown bundle that
 documents **one** UAPI endpoint: how to call it, which parameters it takes,
 which fields the response contains, and how to handle errors.
@@ -19,7 +19,7 @@ skills/
 │   └── references/
 ├── uapi-post-image-compress/
 │   └── …
-└── … 84 more
+└── … 113 more
 ```
 
 Every `SKILL.md` follows the [Agent Skills spec](https://agentskills.io) and
@@ -60,7 +60,7 @@ agent-specific folder (`.claude/skills/`, `.codex/skills/`, etc.).
 - **Want everything**: install with `--all` and let the agent surface the
   right skill at runtime.
 - **Discovery without committing**: run `npx skills add AxT-Team/uapi-agent-skills --list`
-  to see all 86 skills with their human-readable summaries.
+  to see all 115 skills with their human-readable summaries.
 
 ## Choosing skills automatically
 

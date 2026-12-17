@@ -1,10 +1,33 @@
 {
   "generated_by": "tools/uapi_skill_builder.py",
   "generation_mode": "per_operation",
-  "source_spec": "uapi-mcp/.speakeasy/out.openapi.yaml",
+  "source_spec": "https://uapis.cn/openapi.json",
   "output_dir": "skills",
-  "skill_count": 86,
+  "skill_count": 115,
   "skills": [
+    {
+      "skill_name": "uapi-get-ai-models",
+      "operation_id": "get-ai-models",
+      "summary": "查询 AI 模型列表",
+      "method": "GET",
+      "path": "/ai/models",
+      "tag": "AI & Models",
+      "display_name": "UAPI 查询 AI 模型列表 接口",
+      "keywords_zh": [
+        "查询 AI 模型列表",
+        "AI模型列表",
+        "大模型列表",
+        "模型目录",
+        "可用模型"
+      ],
+      "keywords_en": [
+        "get ai models",
+        "ai models",
+        "list ai models",
+        "llm models",
+        "model catalog"
+      ]
+    },
     {
       "skill_name": "uapi-get-clipzy-get",
       "operation_id": "get-clipzy-get",
@@ -73,6 +96,25 @@
       ]
     },
     {
+      "skill_name": "uapi-get-convert-unixtime",
+      "operation_id": "get-convert-unixtime",
+      "summary": "时间戳转换",
+      "method": "GET",
+      "path": "/convert/unixtime",
+      "tag": "Convert",
+      "display_name": "UAPI 时间戳转换 接口",
+      "keywords_zh": [
+        "时间戳转换",
+        "Unix时间戳",
+        "日期转时间戳"
+      ],
+      "keywords_en": [
+        "get convert unixtime",
+        "convert unixtime",
+        "unixtime"
+      ]
+    },
+    {
       "skill_name": "uapi-post-convert-json",
       "operation_id": "post-convert-json",
       "summary": "JSON 格式化",
@@ -91,25 +133,6 @@
         "json formatter",
         "json prettify",
         "json minify"
-      ]
-    },
-    {
-      "skill_name": "uapi-get-convert-unixtime",
-      "operation_id": "get-convert-unixtime",
-      "summary": "时间戳转换",
-      "method": "GET",
-      "path": "/convert/unixtime",
-      "tag": "Convert",
-      "display_name": "UAPI 时间戳转换 接口",
-      "keywords_zh": [
-        "时间戳转换",
-        "Unix时间戳",
-        "日期转时间戳"
-      ],
-      "keywords_en": [
-        "get convert unixtime",
-        "convert unixtime",
-        "unixtime"
       ]
     },
     {
@@ -135,6 +158,190 @@
       ]
     },
     {
+      "skill_name": "uapi-get-daily-word",
+      "operation_id": "get-daily-word",
+      "summary": "每日单词",
+      "method": "GET",
+      "path": "/daily/word",
+      "tag": "Daily",
+      "display_name": "UAPI 每日单词 接口",
+      "keywords_zh": [
+        "每日单词",
+        "每日英语",
+        "每日词汇",
+        "背单词",
+        "英语学习"
+      ],
+      "keywords_en": [
+        "get daily word",
+        "daily word",
+        "word of the day",
+        "english vocabulary",
+        "daily vocabulary"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-dictionary-audio",
+      "operation_id": "get-dictionary-audio",
+      "summary": "单词发音",
+      "method": "GET",
+      "path": "/dictionary/audio",
+      "tag": "Dictionary",
+      "display_name": "UAPI 单词发音 接口",
+      "keywords_zh": [
+        "单词发音",
+        "英语发音",
+        "单词读音",
+        "词典音频",
+        "美式英式发音"
+      ],
+      "keywords_en": [
+        "get dictionary audio",
+        "dictionary audio",
+        "word pronunciation",
+        "pronunciation audio",
+        "tts word"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-dictionary-lookup",
+      "operation_id": "get-dictionary-lookup",
+      "summary": "单词查询",
+      "method": "GET",
+      "path": "/dictionary/lookup",
+      "tag": "Dictionary",
+      "display_name": "UAPI 单词查询 接口",
+      "keywords_zh": [
+        "单词查询",
+        "查词典",
+        "英汉词典",
+        "单词释义",
+        "音标查询"
+      ],
+      "keywords_en": [
+        "get dictionary lookup",
+        "dictionary lookup",
+        "word definition",
+        "english dictionary",
+        "lookup word"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-dictionary-suggest",
+      "operation_id": "get-dictionary-suggest",
+      "summary": "词典推荐语",
+      "method": "GET",
+      "path": "/dictionary/suggest",
+      "tag": "Dictionary",
+      "display_name": "UAPI 词典推荐语 接口",
+      "keywords_zh": [
+        "词典推荐语",
+        "单词联想",
+        "词典补全",
+        "查词建议",
+        "拼写联想"
+      ],
+      "keywords_en": [
+        "get dictionary suggest",
+        "dictionary suggest",
+        "word autocomplete",
+        "word suggestions",
+        "spell suggest"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-food-ingredient",
+      "operation_id": "get-food-ingredient",
+      "summary": "食材搜索",
+      "method": "GET",
+      "path": "/food/ingredient",
+      "tag": "Food",
+      "display_name": "UAPI 食材搜索 接口",
+      "keywords_zh": [
+        "食材搜索",
+        "查食材",
+        "食物搜索",
+        "食材营养查询",
+        "食物热量"
+      ],
+      "keywords_en": [
+        "get food ingredient",
+        "food ingredient",
+        "search ingredient",
+        "ingredient nutrition",
+        "food search"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-food-ingredient-detail",
+      "operation_id": "get-food-ingredient-detail",
+      "summary": "食材营养详情",
+      "method": "GET",
+      "path": "/food/ingredient/detail",
+      "tag": "Food",
+      "display_name": "UAPI 食材营养详情 接口",
+      "keywords_zh": [
+        "食材营养详情",
+        "食材详情",
+        "食物营养成分",
+        "卡路里查询",
+        "营养表"
+      ],
+      "keywords_en": [
+        "get food ingredient detail",
+        "food ingredient detail",
+        "ingredient nutrition detail",
+        "calories info",
+        "nutrition facts"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-food-recipe",
+      "operation_id": "get-food-recipe",
+      "summary": "菜谱搜索",
+      "method": "GET",
+      "path": "/food/recipe",
+      "tag": "Food",
+      "display_name": "UAPI 菜谱搜索 接口",
+      "keywords_zh": [
+        "菜谱搜索",
+        "搜菜谱",
+        "美食菜谱",
+        "做法查询",
+        "食谱搜索"
+      ],
+      "keywords_en": [
+        "get food recipe",
+        "food recipe",
+        "search recipe",
+        "cooking recipe",
+        "recipe finder"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-food-recipe-detail",
+      "operation_id": "get-food-recipe-detail",
+      "summary": "菜谱详情",
+      "method": "GET",
+      "path": "/food/recipe/detail",
+      "tag": "Food",
+      "display_name": "UAPI 菜谱详情 接口",
+      "keywords_zh": [
+        "菜谱详情",
+        "食谱详情",
+        "菜品做法",
+        "做菜步骤",
+        "烹饪详情"
+      ],
+      "keywords_en": [
+        "get food recipe detail",
+        "food recipe detail",
+        "recipe steps",
+        "cooking instructions",
+        "recipe detail"
+      ]
+    },
+    {
       "skill_name": "uapi-get-game-epic-free",
       "operation_id": "get-game-epic-free",
       "summary": "Epic 免费游戏",
@@ -152,6 +359,29 @@
         "game epic-free",
         "epic-free",
         "epic free games"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-game-minecraft-bedrockstatus",
+      "operation_id": "get-game-minecraft-bedrockstatus",
+      "summary": "查询 MC 基岩版服务器",
+      "method": "GET",
+      "path": "/game/minecraft/bedrockstatus",
+      "tag": "Game",
+      "display_name": "UAPI 查询 MC 基岩版服务器 接口",
+      "keywords_zh": [
+        "查询 MC 基岩版服务器",
+        "MC基岩版状态",
+        "Minecraft基岩版",
+        "基岩版服务器查询",
+        "MCBE服务器"
+      ],
+      "keywords_en": [
+        "get game minecraft bedrockstatus",
+        "minecraft bedrock status",
+        "mcbe server status",
+        "bedrock server",
+        "minecraft bedrock"
       ]
     },
     {
@@ -173,6 +403,29 @@
         "minecraft player lookup",
         "minecraft server status",
         "minecraft name history"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-game-minecraft-mods",
+      "operation_id": "get-game-minecraft-mods",
+      "summary": "搜索 MC Mod/插件",
+      "method": "GET",
+      "path": "/game/minecraft/mods",
+      "tag": "Game",
+      "display_name": "UAPI 搜索 MC Mod/插件 接口",
+      "keywords_zh": [
+        "搜索 MC Mod/插件",
+        "MC模组搜索",
+        "Minecraft Mod",
+        "MC插件查询",
+        "Modrinth搜索"
+      ],
+      "keywords_en": [
+        "get game minecraft mods",
+        "minecraft mods",
+        "search mc mods",
+        "minecraft plugins",
+        "mc mod search"
       ]
     },
     {
@@ -215,6 +468,52 @@
         "minecraft player lookup",
         "minecraft server status",
         "minecraft name history"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-game-minecraft-version",
+      "operation_id": "get-game-minecraft-version",
+      "summary": "Minecraft 最新版本",
+      "method": "GET",
+      "path": "/game/minecraft/version",
+      "tag": "Game",
+      "display_name": "UAPI Minecraft 最新版本 接口",
+      "keywords_zh": [
+        "Minecraft 最新版本",
+        "MC最新版本",
+        "我的世界版本",
+        "MC快照版本",
+        "Minecraft版本号"
+      ],
+      "keywords_en": [
+        "get game minecraft version",
+        "minecraft version",
+        "latest minecraft version",
+        "mc release version",
+        "minecraft snapshot"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-game-steam-servers",
+      "operation_id": "get-game-steam-servers",
+      "summary": "查询 Steam 游戏服务器",
+      "method": "GET",
+      "path": "/game/steam/servers",
+      "tag": "Game",
+      "display_name": "UAPI 查询 Steam 游戏服务器 接口",
+      "keywords_zh": [
+        "查询 Steam 游戏服务器",
+        "Steam服务器查询",
+        "游戏服务器状态",
+        "CS2服务器",
+        "Steam联机服务器"
+      ],
+      "keywords_en": [
+        "get game steam servers",
+        "steam servers",
+        "steam server status",
+        "game server query",
+        "steam server list"
       ]
     },
     {
@@ -284,6 +583,100 @@
       ]
     },
     {
+      "skill_name": "uapi-get-image-bing-daily-history",
+      "operation_id": "get-image-bing-daily-history",
+      "summary": "查询必应壁纸历史",
+      "method": "GET",
+      "path": "/image/bing-daily/history",
+      "tag": "Image",
+      "display_name": "UAPI 查询必应壁纸历史 接口",
+      "keywords_zh": [
+        "查询必应壁纸历史",
+        "必应历史壁纸",
+        "Bing历史壁纸",
+        "往期必应壁纸",
+        "每日壁纸归档"
+      ],
+      "keywords_en": [
+        "get image bing daily history",
+        "bing daily history",
+        "bing wallpaper history",
+        "historical bing wallpapers",
+        "bing archive"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-image-motou",
+      "operation_id": "get-image-motou",
+      "summary": "生成摸摸头GIF (QQ号)",
+      "method": "GET",
+      "path": "/image/motou",
+      "tag": "Image",
+      "display_name": "UAPI 生成摸摸头GIF (QQ号) 接口",
+      "keywords_zh": [
+        "生成摸摸头GIF (QQ号)"
+      ],
+      "keywords_en": [
+        "get image motou",
+        "image motou",
+        "motou",
+        "image compression",
+        "image to base64",
+        "base64 to image",
+        "svg to image",
+        "nsfw image detection"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-image-qrcode",
+      "operation_id": "get-image-qrcode",
+      "summary": "生成二维码",
+      "method": "GET",
+      "path": "/image/qrcode",
+      "tag": "Image",
+      "display_name": "UAPI 生成二维码 接口",
+      "keywords_zh": [
+        "生成二维码",
+        "二维码生成"
+      ],
+      "keywords_en": [
+        "get image qrcode",
+        "image qrcode",
+        "qrcode",
+        "image compression",
+        "image to base64",
+        "base64 to image",
+        "svg to image",
+        "nsfw image detection"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-image-tobase64",
+      "operation_id": "get-image-tobase64",
+      "summary": "图片转 Base64",
+      "method": "GET",
+      "path": "/image/tobase64",
+      "tag": "Image",
+      "display_name": "UAPI 图片转 Base64 接口",
+      "keywords_zh": [
+        "图片转 Base64",
+        "图片压缩",
+        "图片转Base64",
+        "Base64转图片",
+        "图片敏感检测"
+      ],
+      "keywords_en": [
+        "get image tobase64",
+        "image tobase64",
+        "tobase64",
+        "image compression",
+        "image to base64",
+        "base64 to image",
+        "svg to image",
+        "nsfw image detection"
+      ]
+    },
+    {
       "skill_name": "uapi-post-image-compress",
       "operation_id": "post-image-compress",
       "summary": "无损压缩图片",
@@ -307,6 +700,29 @@
         "base64 to image",
         "svg to image",
         "nsfw image detection"
+      ]
+    },
+    {
+      "skill_name": "uapi-post-image-decode",
+      "operation_id": "post-image-decode",
+      "summary": "解码并缩放图片",
+      "method": "POST",
+      "path": "/image/decode",
+      "tag": "Image",
+      "display_name": "UAPI 解码并缩放图片 接口",
+      "keywords_zh": [
+        "解码并缩放图片",
+        "图片解码",
+        "图片缩放",
+        "图片格式转换",
+        "调整图片尺寸"
+      ],
+      "keywords_en": [
+        "post image decode",
+        "image decode",
+        "resize image",
+        "decode image",
+        "image transform"
       ]
     },
     {
@@ -336,25 +752,26 @@
       ]
     },
     {
-      "skill_name": "uapi-get-image-motou",
-      "operation_id": "get-image-motou",
-      "summary": "生成摸摸头GIF (QQ号)",
-      "method": "GET",
-      "path": "/image/motou",
+      "skill_name": "uapi-post-image-matting",
+      "operation_id": "post-image-matting",
+      "summary": "图片抠图（背景移除）",
+      "method": "POST",
+      "path": "/image/matting",
       "tag": "Image",
-      "display_name": "UAPI 生成摸摸头GIF (QQ号) 接口",
+      "display_name": "UAPI 图片抠图（背景移除） 接口",
       "keywords_zh": [
-        "生成摸摸头GIF (QQ号)"
+        "图片抠图（背景移除）",
+        "图片抠图",
+        "背景移除",
+        "去除背景",
+        "透明底抠图"
       ],
       "keywords_en": [
-        "get image motou",
-        "image motou",
-        "motou",
-        "image compression",
-        "image to base64",
-        "base64 to image",
-        "svg to image",
-        "nsfw image detection"
+        "post image matting",
+        "image matting",
+        "remove background",
+        "background removal",
+        "cutout image"
       ]
     },
     {
@@ -405,26 +822,26 @@
       ]
     },
     {
-      "skill_name": "uapi-get-image-qrcode",
-      "operation_id": "get-image-qrcode",
-      "summary": "生成二维码",
-      "method": "GET",
-      "path": "/image/qrcode",
+      "skill_name": "uapi-post-image-ocr",
+      "operation_id": "post-image-ocr",
+      "summary": "通用 OCR 文字识别",
+      "method": "POST",
+      "path": "/image/ocr",
       "tag": "Image",
-      "display_name": "UAPI 生成二维码 接口",
+      "display_name": "UAPI 通用 OCR 文字识别 接口",
       "keywords_zh": [
-        "生成二维码",
-        "二维码生成"
+        "通用 OCR 文字识别",
+        "图片文字识别",
+        "OCR识别",
+        "提取图片文字",
+        "图片转文字"
       ],
       "keywords_en": [
-        "get image qrcode",
-        "image qrcode",
-        "qrcode",
-        "image compression",
-        "image to base64",
-        "base64 to image",
-        "svg to image",
-        "nsfw image detection"
+        "post image ocr",
+        "image ocr",
+        "ocr",
+        "text recognition",
+        "extract text from image"
       ]
     },
     {
@@ -477,32 +894,6 @@
       ]
     },
     {
-      "skill_name": "uapi-get-image-tobase64",
-      "operation_id": "get-image-tobase64",
-      "summary": "图片转 Base64",
-      "method": "GET",
-      "path": "/image/tobase64",
-      "tag": "Image",
-      "display_name": "UAPI 图片转 Base64 接口",
-      "keywords_zh": [
-        "图片转 Base64",
-        "图片压缩",
-        "图片转Base64",
-        "Base64转图片",
-        "图片敏感检测"
-      ],
-      "keywords_en": [
-        "get image tobase64",
-        "image tobase64",
-        "tobase64",
-        "image compression",
-        "image to base64",
-        "base64 to image",
-        "svg to image",
-        "nsfw image detection"
-      ]
-    },
-    {
       "skill_name": "uapi-get-history-programmer",
       "operation_id": "get-history-programmer",
       "summary": "程序员历史事件",
@@ -534,24 +925,6 @@
         "get history programmer today",
         "history programmer today",
         "today"
-      ]
-    },
-    {
-      "skill_name": "uapi-post-misc-date-diff",
-      "operation_id": "post-misc-date-diff",
-      "summary": "计算两个日期之间的时间差值",
-      "method": "POST",
-      "path": "/misc/date-diff",
-      "tag": "Misc",
-      "display_name": "UAPI 计算两个日期之间的时间差值 接口",
-      "keywords_zh": [
-        "计算两个日期之间的时间差值",
-        "世界时间"
-      ],
-      "keywords_en": [
-        "post misc date diff",
-        "misc date-diff",
-        "date-diff"
       ]
     },
     {
@@ -628,6 +1001,52 @@
         "get misc lunartime",
         "misc lunartime",
         "lunartime"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-misc-movie-box-office",
+      "operation_id": "get-misc-movie-box-office",
+      "summary": "查询电影票房",
+      "method": "GET",
+      "path": "/misc/movie-box-office",
+      "tag": "Misc",
+      "display_name": "UAPI 查询电影票房 接口",
+      "keywords_zh": [
+        "查询电影票房",
+        "实时票房",
+        "电影票房榜",
+        "今日票房",
+        "院线票房"
+      ],
+      "keywords_en": [
+        "get misc movie box office",
+        "movie box office",
+        "box office",
+        "film box office",
+        "realtime box office"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-misc-movie-rating-rank",
+      "operation_id": "get-misc-movie-rating-rank",
+      "summary": "电影收视排行查询",
+      "method": "GET",
+      "path": "/misc/movie-rating-rank",
+      "tag": "Misc",
+      "display_name": "UAPI 电影收视排行查询 接口",
+      "keywords_zh": [
+        "电影收视排行查询",
+        "收视率排行",
+        "影视排行",
+        "节目收视榜",
+        "电视收视排行"
+      ],
+      "keywords_en": [
+        "get misc movie rating rank",
+        "movie rating rank",
+        "tv ratings rank",
+        "movie rank",
+        "broadcast ratings"
       ]
     },
     {
@@ -768,6 +1187,29 @@
       ]
     },
     {
+      "skill_name": "uapi-get-misc-weather-history",
+      "operation_id": "get-misc-weather-history",
+      "summary": "查询历史天气",
+      "method": "GET",
+      "path": "/misc/weather/history",
+      "tag": "Misc",
+      "display_name": "UAPI 查询历史天气 接口",
+      "keywords_zh": [
+        "查询历史天气",
+        "历史天气",
+        "往年天气",
+        "过去天气查询",
+        "历史气象数据"
+      ],
+      "keywords_en": [
+        "get misc weather history",
+        "weather history",
+        "historical weather",
+        "past weather",
+        "weather archive"
+      ]
+    },
+    {
       "skill_name": "uapi-get-misc-worldtime",
       "operation_id": "get-misc-worldtime",
       "summary": "查询世界时间",
@@ -783,6 +1225,24 @@
         "get misc worldtime",
         "misc worldtime",
         "worldtime"
+      ]
+    },
+    {
+      "skill_name": "uapi-post-misc-date-diff",
+      "operation_id": "post-misc-date-diff",
+      "summary": "计算两个日期之间的时间差值",
+      "method": "POST",
+      "path": "/misc/date-diff",
+      "tag": "Misc",
+      "display_name": "UAPI 计算两个日期之间的时间差值 接口",
+      "keywords_zh": [
+        "计算两个日期之间的时间差值",
+        "世界时间"
+      ],
+      "keywords_en": [
+        "post misc date diff",
+        "misc date-diff",
+        "date-diff"
       ]
     },
     {
@@ -987,6 +1447,29 @@
       ]
     },
     {
+      "skill_name": "uapi-get-saying-random",
+      "operation_id": "get-saying-random",
+      "summary": "一言（随机/每日/场景/此刻）",
+      "method": "GET",
+      "path": "/saying/random",
+      "tag": "Poem",
+      "display_name": "UAPI 一言（随机/每日/场景/此刻） 接口",
+      "keywords_zh": [
+        "一言（随机/每日/场景/此刻）",
+        "随机一言",
+        "每日一言",
+        "场景语录",
+        "精选句子"
+      ],
+      "keywords_en": [
+        "get saying random",
+        "saying random",
+        "random quote",
+        "hitokoto",
+        "daily saying"
+      ]
+    },
+    {
       "skill_name": "uapi-get-answerbook-ask",
       "operation_id": "get-answerbook-ask",
       "summary": "答案之书",
@@ -999,24 +1482,6 @@
       ],
       "keywords_en": [
         "get answerbook ask",
-        "answerbook ask",
-        "ask"
-      ]
-    },
-    {
-      "skill_name": "uapi-post-answerbook-ask",
-      "operation_id": "post-answerbook-ask",
-      "summary": "答案之书 (POST)",
-      "method": "POST",
-      "path": "/answerbook/ask",
-      "tag": "Random",
-      "display_name": "UAPI 答案之书 (POST) 接口",
-      "keywords_zh": [
-        "答案之书 (POST)",
-        "答案之书"
-      ],
-      "keywords_en": [
-        "post answerbook ask",
         "answerbook ask",
         "ask"
       ]
@@ -1064,6 +1529,24 @@
       ]
     },
     {
+      "skill_name": "uapi-post-answerbook-ask",
+      "operation_id": "post-answerbook-ask",
+      "summary": "答案之书 (POST)",
+      "method": "POST",
+      "path": "/answerbook/ask",
+      "tag": "Random",
+      "display_name": "UAPI 答案之书 (POST) 接口",
+      "keywords_zh": [
+        "答案之书 (POST)",
+        "答案之书"
+      ],
+      "keywords_en": [
+        "post answerbook ask",
+        "answerbook ask",
+        "ask"
+      ]
+    },
+    {
       "skill_name": "uapi-get-github-repo",
       "operation_id": "get-github-repo",
       "summary": "查询 GitHub 仓库",
@@ -1080,6 +1563,29 @@
         "github repo",
         "repo",
         "github repo summary"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-github-user",
+      "operation_id": "get-github-user",
+      "summary": "查询 GitHub 用户信息",
+      "method": "GET",
+      "path": "/github/user",
+      "tag": "Social",
+      "display_name": "UAPI 查询 GitHub 用户信息 接口",
+      "keywords_zh": [
+        "查询 GitHub 用户信息",
+        "GitHub用户",
+        "GitHub资料",
+        "GitHub贡献图",
+        "开源作者信息"
+      ],
+      "keywords_en": [
+        "get github user",
+        "github user",
+        "github profile",
+        "github user info",
+        "github activity"
       ]
     },
     {
@@ -1276,6 +1782,27 @@
       ]
     },
     {
+      "skill_name": "uapi-get-text-md5",
+      "operation_id": "get-text-md5",
+      "summary": "MD5 哈希",
+      "method": "GET",
+      "path": "/text/md5",
+      "tag": "Text",
+      "display_name": "UAPI MD5 哈希 接口",
+      "keywords_zh": [
+        "MD5 哈希",
+        "MD5"
+      ],
+      "keywords_en": [
+        "get text md5",
+        "text md5",
+        "md5",
+        "md5 hash",
+        "text analysis",
+        "text conversion"
+      ]
+    },
+    {
       "skill_name": "uapi-post-text-aes-decrypt",
       "operation_id": "post-text-aes-decrypt",
       "summary": "AES 解密",
@@ -1446,24 +1973,49 @@
       ]
     },
     {
-      "skill_name": "uapi-get-text-md5",
-      "operation_id": "get-text-md5",
-      "summary": "MD5 哈希",
-      "method": "GET",
-      "path": "/text/md5",
+      "skill_name": "uapi-post-text-markdown-to-html",
+      "operation_id": "post-text-markdown-to-html",
+      "summary": "Markdown 转 HTML",
+      "method": "POST",
+      "path": "/text/markdown-to-html",
       "tag": "Text",
-      "display_name": "UAPI MD5 哈希 接口",
+      "display_name": "UAPI Markdown 转 HTML 接口",
       "keywords_zh": [
-        "MD5 哈希",
-        "MD5"
+        "Markdown 转 HTML",
+        "MD转HTML",
+        "Markdown渲染",
+        "生成HTML",
+        "文本格式转换"
       ],
       "keywords_en": [
-        "get text md5",
-        "text md5",
-        "md5",
-        "md5 hash",
-        "text analysis",
-        "text conversion"
+        "post text markdown to html",
+        "markdown to html",
+        "md to html",
+        "render markdown",
+        "convert markdown html"
+      ]
+    },
+    {
+      "skill_name": "uapi-post-text-markdown-to-pdf",
+      "operation_id": "post-text-markdown-to-pdf",
+      "summary": "Markdown 转 PDF",
+      "method": "POST",
+      "path": "/text/markdown-to-pdf",
+      "tag": "Text",
+      "display_name": "UAPI Markdown 转 PDF 接口",
+      "keywords_zh": [
+        "Markdown 转 PDF",
+        "MD转PDF",
+        "Markdown导出PDF",
+        "生成PDF文档",
+        "排版导出PDF"
+      ],
+      "keywords_en": [
+        "post text markdown to pdf",
+        "markdown to pdf",
+        "md to pdf",
+        "export markdown pdf",
+        "convert markdown pdf"
       ]
     },
     {
@@ -1509,24 +2061,6 @@
       ]
     },
     {
-      "skill_name": "uapi-post-ai-translate",
-      "operation_id": "post-ai-translate",
-      "summary": "AI智能翻译",
-      "method": "POST",
-      "path": "/ai/translate",
-      "tag": "Translate",
-      "display_name": "UAPI AI智能翻译 接口",
-      "keywords_zh": [
-        "AI智能翻译"
-      ],
-      "keywords_en": [
-        "post ai translate",
-        "ai translate",
-        "translate",
-        "ai translation"
-      ]
-    },
-    {
       "skill_name": "uapi-get-ai-translate-languages",
       "operation_id": "get-ai-translate-languages",
       "summary": "AI翻译配置",
@@ -1543,6 +2077,24 @@
         "get ai translate languages",
         "ai translate languages",
         "languages",
+        "ai translation"
+      ]
+    },
+    {
+      "skill_name": "uapi-post-ai-translate",
+      "operation_id": "post-ai-translate",
+      "summary": "AI智能翻译",
+      "method": "POST",
+      "path": "/ai/translate",
+      "tag": "Translate",
+      "display_name": "UAPI AI智能翻译 接口",
+      "keywords_zh": [
+        "AI智能翻译"
+      ],
+      "keywords_en": [
+        "post ai translate",
+        "ai translate",
+        "translate",
         "ai translation"
       ]
     },
@@ -1587,29 +2139,6 @@
         "translate text",
         "text",
         "text translation"
-      ]
-    },
-    {
-      "skill_name": "uapi-post-web-tomarkdown-async",
-      "operation_id": "post-web-tomarkdown-async",
-      "summary": "网页转 Markdown",
-      "method": "POST",
-      "path": "/web/tomarkdown/async",
-      "tag": "WebParse",
-      "display_name": "UAPI 网页转 Markdown 接口",
-      "keywords_zh": [
-        "网页转 Markdown",
-        "网页转Markdown",
-        "网页元数据",
-        "提取网页图片",
-        "网页解析"
-      ],
-      "keywords_en": [
-        "post web tomarkdown async",
-        "web tomarkdown async",
-        "async",
-        "web to markdown",
-        "web parsing"
       ]
     },
     {
@@ -1674,22 +2203,49 @@
       ]
     },
     {
-      "skill_name": "uapi-post-sensitive-word-analyze",
-      "operation_id": "post-sensitive-word-analyze",
-      "summary": "分析敏感词",
+      "skill_name": "uapi-post-web-tomarkdown-async",
+      "operation_id": "post-web-tomarkdown-async",
+      "summary": "网页转 Markdown",
       "method": "POST",
-      "path": "/sensitive-word/analyze",
-      "tag": "敏感词识别",
-      "display_name": "UAPI 分析敏感词 接口",
+      "path": "/web/tomarkdown/async",
+      "tag": "WebParse",
+      "display_name": "UAPI 网页转 Markdown 接口",
       "keywords_zh": [
-        "分析敏感词",
-        "敏感词检测"
+        "网页转 Markdown",
+        "网页转Markdown",
+        "网页元数据",
+        "提取网页图片",
+        "网页解析"
       ],
       "keywords_en": [
-        "post sensitive word analyze",
-        "sensitive-word analyze",
-        "analyze",
-        "sensitive word detection"
+        "post web tomarkdown async",
+        "web tomarkdown async",
+        "async",
+        "web to markdown",
+        "web parsing"
+      ]
+    },
+    {
+      "skill_name": "uapi-post-execution-run",
+      "operation_id": "post-execution-run",
+      "summary": "在线运行代码",
+      "method": "POST",
+      "path": "/execution/run",
+      "tag": "代码执行",
+      "display_name": "UAPI 在线运行代码 接口",
+      "keywords_zh": [
+        "在线运行代码",
+        "代码执行",
+        "代码沙盒",
+        "运行Python",
+        "在线编译运行"
+      ],
+      "keywords_en": [
+        "post execution run",
+        "execution run",
+        "run code",
+        "code sandbox",
+        "execute code"
       ]
     },
     {
@@ -1708,6 +2264,25 @@
         "get sensitive word analyze query",
         "sensitive-word analyze-query",
         "analyze-query",
+        "sensitive word detection"
+      ]
+    },
+    {
+      "skill_name": "uapi-post-sensitive-word-analyze",
+      "operation_id": "post-sensitive-word-analyze",
+      "summary": "分析敏感词",
+      "method": "POST",
+      "path": "/sensitive-word/analyze",
+      "tag": "敏感词识别",
+      "display_name": "UAPI 分析敏感词 接口",
+      "keywords_zh": [
+        "分析敏感词",
+        "敏感词检测"
+      ],
+      "keywords_en": [
+        "post sensitive word analyze",
+        "sensitive-word analyze",
+        "analyze",
         "sensitive word detection"
       ]
     },
@@ -1731,6 +2306,34 @@
         "sensitive word detection",
         "text moderation",
         "profanity check"
+      ]
+    },
+    {
+      "skill_name": "uapi-get-search-engines",
+      "operation_id": "get-search-engines",
+      "summary": "搜索引擎配置",
+      "method": "GET",
+      "path": "/search/engines",
+      "tag": "智能搜索",
+      "display_name": "UAPI 搜索引擎配置 接口",
+      "keywords_zh": [
+        "搜索引擎配置",
+        "智能搜索",
+        "网页搜索",
+        "站内搜索",
+        "实时搜索",
+        "文件类型搜索"
+      ],
+      "keywords_en": [
+        "get search engines",
+        "search engines",
+        "engines",
+        "smart search",
+        "web search",
+        "site search",
+        "search engine config",
+        "realtime search",
+        "filetype search"
       ]
     },
     {
@@ -1768,31 +2371,95 @@
       ]
     },
     {
-      "skill_name": "uapi-get-search-engines",
-      "operation_id": "get-search-engines",
-      "summary": "搜索引擎配置",
-      "method": "GET",
-      "path": "/search/engines",
-      "tag": "智能搜索",
-      "display_name": "UAPI 搜索引擎配置 接口",
+      "skill_name": "uapi-post-watermark-decode",
+      "operation_id": "post-watermark-decode",
+      "summary": "提取图片隐水印",
+      "method": "POST",
+      "path": "/watermark/decode",
+      "tag": "水印与 AIGC 标识",
+      "display_name": "UAPI 提取图片隐水印 接口",
       "keywords_zh": [
-        "搜索引擎配置",
-        "智能搜索",
-        "网页搜索",
-        "站内搜索",
-        "实时搜索",
-        "文件类型搜索"
+        "提取图片隐水印",
+        "隐水印解码",
+        "读取数字水印",
+        "盲水印提取",
+        "水印检测"
       ],
       "keywords_en": [
-        "get search engines",
-        "search engines",
-        "engines",
-        "smart search",
-        "web search",
-        "site search",
-        "search engine config",
-        "realtime search",
-        "filetype search"
+        "post watermark decode",
+        "watermark decode",
+        "extract invisible watermark",
+        "decode blind watermark",
+        "detect watermark"
+      ]
+    },
+    {
+      "skill_name": "uapi-post-watermark-embed",
+      "operation_id": "post-watermark-embed",
+      "summary": "添加图片隐水印",
+      "method": "POST",
+      "path": "/watermark/embed",
+      "tag": "水印与 AIGC 标识",
+      "display_name": "UAPI 添加图片隐水印 接口",
+      "keywords_zh": [
+        "添加图片隐水印",
+        "嵌入隐水印",
+        "数字盲水印",
+        "图片加水印",
+        "隐形水印"
+      ],
+      "keywords_en": [
+        "post watermark embed",
+        "watermark embed",
+        "embed invisible watermark",
+        "blind watermark",
+        "add hidden watermark"
+      ]
+    },
+    {
+      "skill_name": "uapi-post-watermark-label",
+      "operation_id": "post-watermark-label",
+      "summary": "添加 AI 生成内容标识",
+      "method": "POST",
+      "path": "/watermark/label",
+      "tag": "水印与 AIGC 标识",
+      "display_name": "UAPI 添加 AI 生成内容标识 接口",
+      "keywords_zh": [
+        "添加 AI 生成内容标识",
+        "AIGC标识",
+        "AI生成水印",
+        "合规标识",
+        "图片AI标注"
+      ],
+      "keywords_en": [
+        "post watermark label",
+        "watermark label",
+        "aigc label",
+        "ai generated content label",
+        "content provenance"
+      ]
+    },
+    {
+      "skill_name": "uapi-post-watermark-producer-code",
+      "operation_id": "post-watermark-producer-code",
+      "summary": "生成 AIGC 服务提供者编码",
+      "method": "POST",
+      "path": "/watermark/producer-code",
+      "tag": "水印与 AIGC 标识",
+      "display_name": "UAPI 生成 AIGC 服务提供者编码 接口",
+      "keywords_zh": [
+        "生成 AIGC 服务提供者编码",
+        "服务提供者编码",
+        "AIGC编码生成",
+        "AIGC编码校验",
+        "27位合规编码"
+      ],
+      "keywords_en": [
+        "post watermark producer code",
+        "watermark producer code",
+        "aigc producer code",
+        "generate producer code",
+        "validate producer code"
       ]
     }
   ]
